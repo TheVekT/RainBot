@@ -29,11 +29,6 @@ YTDL_OPTS = {
     "quiet": True,
     "noplaylist": True,
     "skip_download": True,
-    "extractor_args": {
-        "youtube": {
-            "player_client": ["web_embedded"],
-        },
-    },
 }
 
 
