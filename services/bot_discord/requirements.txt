@@ -20,4 +20,4 @@ python-dotenv==1.2.2
 setuptools==82.0.1
 typing_extensions==4.15.0
 yarl==1.24.2
-yt-dlp[default]==2026.10.26
+yt-dlp[default]==2026.12.12
